@@ -7,6 +7,7 @@ const employees = [
     { id: 2, name: "María García", tasks: [] }
 ];
 
+"Estableciendo funciones básicas"
 function displayEmployees() {
     const container = document.getElementById('employee-list');
     container.innerHTML = employees.map(emp => 
