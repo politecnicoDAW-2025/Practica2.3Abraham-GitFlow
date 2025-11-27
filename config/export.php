@@ -1,0 +1,1 @@
+"Planteamiento de tipos de tarea"
