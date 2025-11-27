@@ -1,6 +1,7 @@
 // Sistema de gestión de tareas - v1.0.0
 // C1-BaseProyecto
 
+"Inicializando desarrollo"
 const employees = [
     { id: 1, name: "Juan Pérez", tasks: [] },
     { id: 2, name: "María García", tasks: [] }
