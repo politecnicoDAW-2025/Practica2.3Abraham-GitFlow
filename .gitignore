@@ -1,0 +1,15 @@
+# Archivos de configuración local
+config/local.php
+*.log
+
+# Dependencias
+node_modules/
+vendor/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+temp/
+*.tmp
